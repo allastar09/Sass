@@ -1,0 +1,40 @@
+*{
+    margin: 0px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: sans-serif;
+    margin: auto;
+    padding: 50px;
+    max-width: 1000px;
+    h1{
+        font-size: 30px;
+        color: Blue;
+    }
+    nav{
+        display: flex;
+        gap: 20px;
+        a{
+            font-size: 18px;
+            text-decoration: none;
+            color: cadetblue;
+        }
+    }
+    div button{
+        width: 100px;
+        height: 30px;
+        background-color: black;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        &:hover{
+            background-color: rgb(224, 195, 34);
+            scale: 1.1;
+            transition: all 10s;
+            padding: 600px;
+            font-size: 100px;
+        }
+    }
+}
